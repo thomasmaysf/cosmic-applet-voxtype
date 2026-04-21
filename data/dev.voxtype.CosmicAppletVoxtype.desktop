@@ -1,0 +1,14 @@
+[Desktop Entry]
+Name=Voxtype
+Comment=Voxtype push-to-talk status applet
+Type=Application
+Exec=cosmic-applet-voxtype
+Terminal=false
+Icon=audio-input-microphone-symbolic
+StartupNotify=false
+NoDisplay=true
+Categories=COSMIC;
+Keywords=COSMIC;Voxtype;PushToTalk;
+X-CosmicApplet=true
+X-CosmicAppletId=dev.voxtype.CosmicAppletVoxtype
+X-CosmicHoverPopup=Auto
